@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>KIRDO – Projet de Marketing Digital</title>
+<meta name="claude:search" content="Présentation éditoriale du projet de marketing digital KIRDO, plateforme intelligente de location d’équipements pour la maison. Sept étapes illustrées : problème, fonctionnalités, Agent IA, données, schéma en cinq blocs, scénario et contraintes. Design moderne indigo et corail.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f1ea;--card:#ffffff;--ink:#1a1b2e;--muted:#62647a;--accent:#e4572e;--accent2:#2b2f77;--gold:#f0b429;--soft:#eceaf7;--line:#e3ded3;
+--h1:#1c1f5c;--h2:#3b2a7a;--h3:#7a2e6e;
+--serif:"Fraunces",Georgia,"Times New Roman",serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e0f1a;--card:#171829;--ink:#ecebf5;--muted:#a3a5bd;--accent:#ff7a59;--accent2:#a9adff;--gold:#f5c44f;--soft:#20223b;--line:#2a2c47;--h1:#141650;--h2:#2a1c5e;--h3:#5a1f55}}
+:root[data-theme="dark"]{--bg:#0e0f1a;--card:#171829;--ink:#ecebf5;--muted:#a3a5bd;--accent:#ff7a59;--accent2:#a9adff;--gold:#f5c44f;--soft:#20223b;--line:#2a2c47;--h1:#141650;--h2:#2a1c5e;--h3:#5a1f55}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.65}
+.hero{position:relative;overflow:hidden;color:#fff;padding:84px 22px 96px;text-align:center;background:radial-gradient(900px 400px at 85% -10%,rgba(240,180,41,.35),transparent 60%),radial-gradient(700px 400px at 5% 110%,rgba(228,87,46,.45),transparent 60%),linear-gradient(135deg,var(--h1),var(--h2) 55%,var(--h3))}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%)}
+.hero>*{position:relative}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;border:1px solid rgba(255,255,255,.35);padding:6px 16px;border-radius:999px;margin-bottom:22px;backdrop-filter:blur(4px)}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(3.6rem,15vw,8rem);line-height:1;margin:0;letter-spacing:.06em;background:linear-gradient(180deg,#fff 30%,#ffd9c9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:620px;margin:20px auto 0;font-size:1.1rem;opacity:.92}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px}
+.chips span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:7px 16px;border-radius:999px;font-size:.9rem}
+.chips span:nth-child(1){border-color:var(--gold)}.chips span:nth-child(2){border-color:#ff8a65}.chips span:nth-child(3){border-color:#9fa8ff}
+main{max-width:980px;margin:-48px auto 0;padding:0 16px 64px;position:relative}
+section{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px 30px 30px;margin:22px 0;box-shadow:0 18px 40px -26px rgba(26,27,46,.35);position:relative;overflow:hidden}
+.num{position:absolute;right:22px;top:-6px;font-family:var(--serif);font-weight:800;font-size:7.5rem;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--line);pointer-events:none}
+.tag{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.5rem,4.5vw,2rem);margin:6px 0 16px;color:var(--ink);position:relative}
+h2::after{content:"";display:block;width:54px;height:4px;border-radius:4px;margin-top:10px;background:linear-gradient(90deg,var(--accent),var(--gold))}
+p{margin:10px 0}
+.k{color:var(--accent);font-weight:600}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}
+.fcard{background:var(--soft);border-radius:16px;padding:18px;border-top:4px solid var(--accent)}
+.fcard:nth-child(2){border-color:var(--gold)}.fcard:nth-child(3){border-color:var(--accent2)}
+.fcard b{display:block;font-family:var(--serif);font-size:1.7rem;color:var(--accent);line-height:1}
+.fcard:nth-child(2) b{color:var(--gold)}.fcard:nth-child(3) b{color:var(--accent2)}
+.fcard span{display:block;margin-top:8px;font-size:.95rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.box{background:var(--soft);border-radius:16px;padding:16px 18px}
+.box small{display:block;letter-spacing:.14em;text-transform:uppercase;font-size:.7rem;color:var(--accent);font-weight:600;margin-bottom:4px}
+.scroll{overflow-x:auto;border-radius:14px;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;min-width:540px}
+th{background:linear-gradient(90deg,var(--h1),var(--h2));color:#fff;text-align:left;padding:12px 14px;font-weight:600;font-size:.9rem}
+td{padding:12px 14px;border-top:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:var(--soft)}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:20px;counter-reset:s}
+.step{position:relative;background:var(--soft);border-radius:16px;padding:44px 14px 16px;font-size:.9rem}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-16px;left:14px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-weight:800;color:#fff;background:linear-gradient(135deg,var(--accent),var(--gold));box-shadow:0 6px 14px -4px var(--accent)}
+.step strong{display:block;font-family:var(--serif);font-size:1.05rem;margin-bottom:4px}
+.step:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--accent);font-weight:700;z-index:2;background:var(--card);border-radius:50%;width:22px;height:22px;display:grid;place-items:center;font-size:.8rem}
+.tl{list-style:none;margin:16px 0;padding:0 0 0 26px;border-left:2px dashed var(--accent)}
+.tl li{position:relative;margin:0 0 16px;padding-left:10px}
+.tl li::before{content:"";position:absolute;left:-35px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid var(--card);box-shadow:0 0 0 2px var(--accent)}
+.quote{margin-top:18px;padding:20px 22px;border-radius:18px;color:#fff;background:linear-gradient(135deg,var(--h1),var(--h3));position:relative}
+.quote em{font-family:var(--serif);font-size:1.15rem;display:block}
+.quote small{display:block;margin-top:10px;opacity:.75}
+.quote b{color:var(--gold);letter-spacing:.14em;text-transform:uppercase;font-size:.72rem}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:0 16px 36px}
+@media (max-width:760px){.grid3,.two{grid-template-columns:1fr}.flow{grid-template-columns:1fr;gap:26px}.step:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-22px;transform:translateX(-50%)}.num{font-size:5rem}section{padding:28px 20px 24px}.hero{padding:64px 18px 84px}}
+.band{max-width:980px;margin:-52px auto 0;padding:0 16px;position:relative;z-index:3;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.eq{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 12px 16px;text-align:center;box-shadow:0 18px 40px -22px rgba(26,27,46,.45);transition:transform .25s}
+.eq:hover{transform:translateY(-6px) rotate(-1deg)}
+.eq svg{width:76px;height:76px;fill:none;stroke:var(--accent);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.eq:nth-child(2) svg{stroke:var(--gold)}.eq:nth-child(3) svg{stroke:var(--accent2)}.eq:nth-child(4) svg{stroke:#e0559a}
+.eq b{display:block;font-family:var(--serif);margin-top:6px}
+.eq small{color:var(--muted);font-size:.8rem}
+.eq .f{fill:var(--soft)}
+main{margin-top:22px}
+.quote svg{position:absolute;right:14px;bottom:10px;width:90px;height:90px;fill:none;stroke:rgba(255,255,255,.28);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:760px){.band{grid-template-columns:repeat(2,1fr)}}
+.demo{background:linear-gradient(135deg,var(--h1),var(--h2) 60%,var(--h3));color:#fff;border:none}
+.demo h2{color:#fff}.demo .tag{color:var(--gold)}.demo .num{-webkit-text-stroke:1.5px rgba(255,255,255,.18)}
+.ctrl{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0}
+.ctrl label{display:block;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;opacity:.85;margin-bottom:6px}
+.ctrl select,.ctrl input{width:100%;padding:11px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:#fff;font:inherit}
+.ctrl select option{color:#1a1b2e}
+.ctrl input[type=range]{padding:0;accent-color:var(--gold)}
+.res{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:18px 20px;margin-top:6px;min-height:84px}
+.res em{font-family:var(--serif);font-size:1.15rem;display:block}
+.res small{opacity:.75;display:block;margin-top:8px}
+@media (max-width:760px){.ctrl{grid-template-columns:1fr}}
+:root{--bg:#f1f4ee;--card:#ffffff;--ink:#12261d;--muted:#5b6f64;--accent:#b7791f;--accent2:#1f6f54;--gold:#f2c14e;--soft:#e3eee6;--line:#d7e2d9;--h1:#0b3d2e;--h2:#14563f;--h3:#1f7a5a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1511;--card:#121f19;--ink:#e8f1ec;--muted:#9db3a6;--accent:#f2c14e;--accent2:#6ee7b7;--gold:#f2c14e;--soft:#1a2b23;--line:#25392f;--h1:#062b1f;--h2:#0d4030;--h3:#166046}}
+:root[data-theme="dark"]{--bg:#0b1511;--card:#121f19;--ink:#e8f1ec;--muted:#9db3a6;--accent:#f2c14e;--accent2:#6ee7b7;--gold:#f2c14e;--soft:#1a2b23;--line:#25392f;--h1:#062b1f;--h2:#0d4030;--h3:#166046}
+.hero{background:radial-gradient(900px 400px at 85% -10%,rgba(242,193,78,.4),transparent 60%),radial-gradient(700px 400px at 5% 110%,rgba(110,231,183,.28),transparent 60%),linear-gradient(135deg,var(--h1),var(--h2) 55%,var(--h3))}
+.hero h1{background:linear-gradient(180deg,#fff 30%,#f6e3a8);-webkit-background-clip:text;background-clip:text}
+.chips span:nth-child(1){border-color:#f2c14e}.chips span:nth-child(2){border-color:#6ee7b7}.chips span:nth-child(3){border-color:#fff}
+.eq:nth-child(4) svg{stroke:#4aa88a}.eq:nth-child(3) svg{stroke:var(--accent2)}
+.step::before{color:#12261d}
+:root{--bg:#f8f1ee;--card:#ffffff;--ink:#2a1218;--muted:#7a5f66;--accent:#b4233c;--accent2:#7a1f3d;--gold:#e8a87c;--soft:#f6e6e6;--line:#ecdcdc;--h1:#4a0f24;--h2:#7a1f3d;--h3:#a8324d}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#170b0f;--card:#22121a;--ink:#f5e9ec;--muted:#c0a3ab;--accent:#ff8fa3;--accent2:#ffb3c1;--gold:#f4c095;--soft:#301a22;--line:#44262f;--h1:#3a0a1b;--h2:#5e1530;--h3:#8a2342}}
+:root[data-theme="dark"]{--bg:#170b0f;--card:#22121a;--ink:#f5e9ec;--muted:#c0a3ab;--accent:#ff8fa3;--accent2:#ffb3c1;--gold:#f4c095;--soft:#301a22;--line:#44262f;--h1:#3a0a1b;--h2:#5e1530;--h3:#8a2342}
+.hero{background:radial-gradient(900px 400px at 85% -10%,rgba(244,192,149,.45),transparent 60%),radial-gradient(700px 400px at 5% 110%,rgba(255,143,163,.35),transparent 60%),linear-gradient(135deg,var(--h1),var(--h2) 55%,var(--h3))}
+.hero h1{background:linear-gradient(180deg,#fff 30%,#f9d9c4);-webkit-background-clip:text;background-clip:text}
+.chips span:nth-child(1){border-color:#f4c095}.chips span:nth-child(2){border-color:#ff8fa3}.chips span:nth-child(3){border-color:#fff}
+.eq:nth-child(3) svg{stroke:var(--accent2)}.eq:nth-child(4) svg{stroke:#c9748a}
+.step::before{color:#fff}
+:root{--bg:#f6f7f9;--card:#ffffff;--ink:#14213d;--muted:#5d6678;--accent:#e8590c;--accent2:#0e7c86;--gold:#f59f00;--green:#4c9a2a;--soft:#eef1f6;--line:#dfe4ec;--h1:#14213d;--h2:#1d3557;--h3:#0e6f78}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1320;--card:#151d30;--ink:#eaeef6;--muted:#a0abc0;--accent:#ff8a3d;--accent2:#4fd1c5;--gold:#ffc145;--green:#7bd957;--soft:#1d2740;--line:#2a3652;--h1:#0a1020;--h2:#14213d;--h3:#0e5f68}}
+:root[data-theme="dark"]{--bg:#0d1320;--card:#151d30;--ink:#eaeef6;--muted:#a0abc0;--accent:#ff8a3d;--accent2:#4fd1c5;--gold:#ffc145;--green:#7bd957;--soft:#1d2740;--line:#2a3652;--h1:#0a1020;--h2:#14213d;--h3:#0e5f68}
+.hero{background:radial-gradient(900px 400px at 85% -10%,rgba(232,89,12,.45),transparent 60%),radial-gradient(700px 400px at 5% 110%,rgba(14,124,134,.55),transparent 60%),linear-gradient(135deg,var(--h1),var(--h2) 60%,var(--h3))}
+.hero h1{background:linear-gradient(180deg,#fff 35%,#ffd2b3);-webkit-background-clip:text;background-clip:text}
+.chips span{font-weight:600}
+.chips span:nth-child(1){background:rgba(79,209,197,.22);border-color:#4fd1c5}.chips span:nth-child(2){background:rgba(255,138,61,.25);border-color:#ff8a3d}.chips span:nth-child(3){background:rgba(123,217,87,.22);border-color:#7bd957}
+.eq:nth-child(1) svg{stroke:var(--green)}.eq:nth-child(2) svg{stroke:var(--accent)}.eq:nth-child(3) svg{stroke:var(--accent2)}.eq:nth-child(4) svg{stroke:var(--accent)}
+.eq:nth-child(1) small{color:var(--green)}.eq:nth-child(2) small,.eq:nth-child(4) small{color:var(--accent)}.eq:nth-child(3) small{color:var(--accent2)}
+.fcard:nth-child(1){border-color:var(--accent2)}.fcard:nth-child(1) b{color:var(--accent2)}.fcard:nth-child(2){border-color:var(--accent)}.fcard:nth-child(2) b{color:var(--accent)}.fcard:nth-child(3){border-color:var(--green)}.fcard:nth-child(3) b{color:var(--green)}
+.step::before{color:#14213d}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="eyebrow">Projet de Marketing Digital</div>
+<h1>KIRDO</h1>
+<p>Plateforme intelligente de location d’équipements pour la maison</p>
+<div class="chips"><span>Nettoyage</span><span>Bricolage</span><span>Jardinage</span></div>
+</header>
+<div class="band">
+<div class="eq"><svg viewBox="0 0 64 64"><rect class="f" x="12" y="34" width="34" height="12" rx="4"/><circle cx="18" cy="50" r="6"/><circle cx="42" cy="50" r="6"/><path d="M46 40l10-26M52 14h8M20 34v-6h14v6"/></svg><b>Tondeuse</b><small>Jardinage</small></div>
+<div class="eq"><svg viewBox="0 0 64 64"><path class="f" d="M6 18h34a6 6 0 0 1 6 6v6H14l-4 18H4z"/><path d="M46 22h10M46 28h10M14 30h32"/><path d="M20 48h10"/></svg><b>Perceuse</b><small>Bricolage</small></div>
+<div class="eq"><svg viewBox="0 0 64 64"><circle class="f" cx="22" cy="46" r="10"/><circle cx="22" cy="46" r="3"/><path d="M32 46h22M44 46l8-30M52 16h6"/></svg><b>Aspirateur</b><small>Nettoyage</small></div>
+<div class="eq"><svg viewBox="0 0 64 64"><path d="M18 6l-6 52M44 6l6 52"/><path d="M16 18h29M15 30h32M14 42h34"/></svg><b>Échelle</b><small>Bricolage</small></div>
+</div>
+<main>
+
+<section>
+<div class="num">01</div>
+<div class="tag">Étape 1</div>
+<h2>Du problème à l’idée</h2>
+<p><span class="k">Problème :</span> Certains équipements pour la maison sont coûteux et ne sont utilisés que rarement. Leur achat représente donc une dépense inutile pour plusieurs personnes.</p>
+<div class="two">
+<div class="box"><small>Cible</small>Les familles, les étudiants, les locataires et les propriétaires de maisons.</div>
+<div class="box"><small>Nom</small>KIRDO, une plateforme qui facilite le partage et la location des équipements.</div>
+</div>
+<p><span class="k">Solution :</span> KIRDO est une plateforme numérique intelligente qui permet aux particuliers de louer et de proposer à la location des équipements de nettoyage, de bricolage et de jardinage.</p>
+</section>
+
+<section>
+<div class="num">02</div>
+<div class="tag">Étape 2</div>
+<h2>Fonctionnalités et originalité</h2>
+<div class="grid3">
+<div class="fcard"><b>1</b><span>Rechercher des équipements selon le type, le prix et la localisation.</span></div>
+<div class="fcard"><b>2</b><span>Consulter les disponibilités et réserver un équipement en ligne.</span></div>
+<div class="fcard"><b>3</b><span>Proposer des recommandations personnalisées selon les besoins et le budget de l’utilisateur.</span></div>
+</div>
+<p><span class="k">Originalité :</span> Contrairement aux plateformes d’annonces générales, KIRDO est spécialisée dans la location d’équipements pour la maison et utilise l’IA pour faciliter la recherche et les recommandations.</p>
+</section>
+
+<section>
+<div class="num">03</div>
+<div class="tag">Étape 3</div>
+<h2>Choisir et justifier l’approche IA</h2>
+<p><span class="k">Approche choisie :</span> Agent IA — L’Agent IA analyse les besoins de l’utilisateur, son budget et le type d’équipement recherché afin de lui recommander les équipements les plus adaptés.</p>
+<p><span class="k">Justification :</span> L’approche Agent IA est adaptée parce qu’elle permet d’analyser une demande et de réaliser une mission intelligente : rechercher et recommander des équipements.</p>
+</section>
+
+<section>
+<div class="num">04</div>
+<div class="tag">Étape 4</div>
+<h2>Données, connaissances et outils</h2>
+<div class="scroll"><table>
+<tr><th>Données</th><th>Source</th><th>Utilité</th></tr>
+<tr><td><b>Besoins et budget</b></td><td>Formulaire utilisateur</td><td>Personnaliser les recommandations</td></tr>
+<tr><td><b>Prix et disponibilité</b></td><td>Catalogue des équipements</td><td>Vérifier les informations</td></tr>
+<tr><td><b>Localisation</b></td><td>Données utilisateur</td><td>Trouver les équipements à proximité</td></tr>
+<tr><td><b>Avis</b></td><td>Évaluations des utilisateurs</td><td>Renforcer la confiance</td></tr>
+</table></div>
+<div class="two">
+<div class="box"><small>Modèle IA</small>GPT ou Gemini pour analyser les demandes et générer des recommandations.</div>
+<div class="box"><small>Outils</small>Base de données, catalogue des équipements et outil de recherche.</div>
+</div>
+</section>
+
+<section>
+<div class="num">05</div>
+<div class="tag">Étape 5</div>
+<h2>Schéma de fonctionnement</h2>
+<div class="flow">
+<div class="step"><strong>Entrées</strong>Type d’équipement, budget, localisation et durée.</div>
+<div class="step"><strong>Agent IA</strong>Analyse les besoins de l’utilisateur.</div>
+<div class="step"><strong>Recherche</strong>Consulte le catalogue et vérifie les disponibilités.</div>
+<div class="step"><strong>Recommandation</strong>Propose les équipements les plus adaptés.</div>
+<div class="step"><strong>Résultat</strong>L’utilisateur choisit et réserve son équipement.</div>
+</div>
+</section>
+
+<section>
+<div class="num">06</div>
+<div class="tag">Étape 6</div>
+<h2>Scénario concret d’utilisation</h2>
+<ul class="tl">
+<li>Une personne souhaite entretenir son jardin, mais elle ne possède pas de tondeuse à gazon. Elle saisit son besoin, son budget et sa localisation.</li>
+<li>L’Agent IA analyse sa demande, recherche les tondeuses à gazon disponibles dans le catalogue et recommande les équipements adaptés à ses besoins et à son budget.</li>
+<li>L’utilisateur choisit une tondeuse et effectue sa réservation.</li>
+</ul>
+<div class="quote"><b>Exemple de résultat</b><em>« Nous vous recommandons une tondeuse à gazon disponible à 30 DT par jour, adaptée à votre besoin et à votre budget. »</em><small>(Prix fictif donné à titre d’exemple)</small><svg viewBox="0 0 64 64"><rect x="12" y="34" width="34" height="12" rx="4"/><circle cx="18" cy="50" r="6"/><circle cx="42" cy="50" r="6"/><path d="M46 40l10-26M52 14h8M20 34v-6h14v6"/></svg></div>
+</section>
+
+<section class="demo">
+<div class="num">★</div>
+<div class="tag">Essayez l’Agent KIRDO</div>
+<h2>Simulation interactive</h2>
+<p>Choisissez un besoin, un budget et une durée : l’agent recommande l’équipement adapté.</p>
+<div class="ctrl">
+<div><label for="eq">Équipement</label><select id="eq"><option value="tondeuse">Tondeuse à gazon</option><option value="perceuse">Perceuse</option><option value="aspirateur">Aspirateur professionnel</option><option value="echelle">Échelle</option><option value="karcher">Nettoyeur haute pression</option><option value="taille">Taille-haie</option></select></div>
+<div><label for="bd">Budget par jour : <span id="bdv">30</span> DT</label><input id="bd" type="range" min=5 max=60 step=5 value=30></div>
+<div><label for="dj">Durée</label><select id="dj"><option value="1">1 jour</option><option value="2">2 jours</option><option value="3">3 jours</option><option value="7">1 semaine</option></select></div>
+</div>
+<div class="res" id="res"></div>
+</section>
+
+<section>
+<div class="num">07</div>
+<div class="tag">Étape 7</div>
+<h2>Contraintes et responsabilité</h2>
+<div class="scroll"><table>
+<tr><th>Catégorie</th><th>Problématique identifiée</th><th>Mesure préventive</th></tr>
+<tr><td><b>Contrainte technique ou économique</b></td><td>La disponibilité des équipements peut ne pas être actualisée en temps réel.</td><td>Mettre à jour régulièrement le catalogue et les informations de disponibilité.</td></tr>
+<tr><td><b>Enjeu éthique</b></td><td>Un équipement loué peut être endommagé ou les informations publiées peuvent être incorrectes.</td><td>Vérifier les informations, afficher les évaluations des utilisateurs et définir des règles claires de location et de responsabilité.</td></tr>
+</table></div>
+</section>
+
+</main>
+<footer>KIRDO • Projet de Marketing Digital</footer>
+<script>
+(function(){
+var C={tondeuse:['une tondeuse à gazon',30],perceuse:['une perceuse',15],aspirateur:['un aspirateur professionnel',20],echelle:['une échelle',10],karcher:['un nettoyeur haute pression',35],taille:['un taille-haie',25]};
+var eq=document.getElementById('eq'),bd=document.getElementById('bd'),dj=document.getElementById('dj'),bv=document.getElementById('bdv'),res=document.getElementById('res');
+function go(){
+var c=C[eq.value],b=+bd.value,d=+dj.value;bv.textContent=b;
+var h;
+if(c[1]<=b){h='<em>Nous vous recommandons '+c[0]+' disponible à '+c[1]+' DT par jour, soit '+(c[1]*d)+' DT pour '+d+(d>1?' jours':' jour')+'.</em>';}
+else{h='<em>Cet équipement coûte '+c[1]+' DT par jour, au-dessus de votre budget. Augmentez le budget à '+c[1]+' DT pour le réserver.</em>';}
+res.innerHTML=h+'<small>Catalogue et prix fictifs, donnés à titre de démonstration.</small>';}
+eq.onchange=go;dj.onchange=go;bd.oninput=go;go();
+})();
+</script>
+</body>
+</html>
